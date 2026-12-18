@@ -1,0 +1,19 @@
+{
+  "hold": 99.0,
+  "duration": 13.0,
+  "force": 7500.0,
+  "dry": 1130.0,
+  "radius": 200000.0,
+  "mu": 65138398000.0,
+  "omega": 4.520785218583258e-05,
+  "touch": 1.0,
+  "tau": 2.0,
+  "braking_fraction": 0.3333333333333333,
+  "slowing_fraction": 0.5,
+  "start_fraction": 0.5,
+  "height_tol": 0.1,
+  "speed_tol": 0.1,
+  "terminal_scale": 4.0,
+  "hold_response": 2.0,
+  "timeout": 2000.0
+}
